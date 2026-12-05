@@ -1,5 +1,3 @@
-# Budget-dashboard-PowerBi
-Power BI + DAX budget tracker. Two-page report covering income vs. expenses, savings rate, opening-to-closing balance waterfall, unpaid bill alerts and MoM trends. Star-schema model with a custom date table.
 # Personal Budget Dashboard (Power BI)
 
 Income, expense, bills and savings tracker built in Power BI Desktop.
