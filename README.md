@@ -22,12 +22,9 @@ Income, expense, bills and savings tracker built in Power BI Desktop.
 Tables: `Income`, `Expenditure`, `Calendar` (date table), `WF` (waterfall helper)
 Built with DAX measures for time comparisons and savings rate.
 
-## Screenshots
-![Year view](year.png)
-![Monthly view](monthly.png)
 
 ## How to open
-Download `BUDGET.pbix` and open it in Power BI Desktop (free).
+Download `BUDGET.pbix` and open it in Power BI Desktop 
 
 ## Tools
 Power BI Desktop · DAX · Power Query
